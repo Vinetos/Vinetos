@@ -55,8 +55,8 @@
 ### :zap: My Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#580416](https://github.com/NixOS/nixpkgs/pull/580416#issuecomment-6518590640) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-2. 🗣 Commented on [#574665](https://github.com/NixOS/nixpkgs/pull/574665#issuecomment-6210937188) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+1. 💪 Opened PR [#592704](https://github.com/NixOS/nixpkgs/pull/592704) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+2. 🗣 Commented on [#580416](https://github.com/NixOS/nixpkgs/pull/580416#issuecomment-6518590640) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
 3. 🗣 Commented on [#570896](https://github.com/NixOS/nixpkgs/pull/570896#issuecomment-6186693214) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
 4. 🎉 Merged PR [#3379](https://github.com/kubernetes-sigs/cluster-api-provider-openstack/pull/3379) in [kubernetes-sigs/cluster-api-provider-openstack](https://github.com/kubernetes-sigs/cluster-api-provider-openstack)
 5. 💪 Opened PR [#3383](https://github.com/kubernetes-sigs/cluster-api-provider-openstack/pull/3383) in [kubernetes-sigs/cluster-api-provider-openstack](https://github.com/kubernetes-sigs/cluster-api-provider-openstack)
